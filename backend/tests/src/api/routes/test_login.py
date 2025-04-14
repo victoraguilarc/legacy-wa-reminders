@@ -3,8 +3,8 @@ from unittest.mock import patch
 from fastapi.testclient import TestClient
 from sqlmodel import Session
 
-from src.core.config import settings
-from src.core.security import verify_password
+from src.common.config import settings
+from src.common.security import verify_password
 from src.crud import create_user
 from src.models import UserCreate
 from tests.src.utils.user import user_authentication_headers

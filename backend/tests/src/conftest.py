@@ -4,8 +4,8 @@ import pytest
 from fastapi.testclient import TestClient
 from sqlmodel import Session, delete
 
-from src.core.config import settings
-from src.core.db import engine, init_db
+from src.common.config import settings
+from src.common.db import engine, init_db
 from src.main import app
 from src.models import Item, User
 from tests.src.utils.user import authentication_token_from_email

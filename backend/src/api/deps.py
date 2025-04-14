@@ -8,9 +8,9 @@ from jwt.exceptions import InvalidTokenError
 from pydantic import ValidationError
 from sqlmodel import Session
 
-from src.core import security
-from src.core.config import settings
-from src.core.db import engine
+from src.common import security
+from src.common.config import settings
+from src.common.db import engine
 from src.models import TokenPayload, User
 
 reusable_oauth2 = OAuth2PasswordBearer(

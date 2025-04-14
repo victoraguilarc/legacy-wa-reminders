@@ -5,8 +5,8 @@ from fastapi.testclient import TestClient
 from sqlmodel import Session, select
 
 from src import crud
-from src.core.config import settings
-from src.core.security import verify_password
+from src.common.config import settings
+from src.common.security import verify_password
 from src.models import User, UserCreate
 from tests.src.utils.utils import random_email, random_lower_string
 
@@ -38,8 +38,8 @@ def test_create_user_new_email(
 ) -> None:
     with (
         patch("app.utils.send_email", return_value=None),
-        patch("app.core.config.settings.SMTP_HOST", "smtp.example.com"),
-        patch("app.core.config.settings.SMTP_USER", "admin@example.com"),
+        patch("app.common.config.settings.SMTP_HOST", "smtp.example.com"),
+        patch("app.common.config.settings.SMTP_USER", "admin@example.com"),
     ):
         username = random_email()
         password = random_lower_string()

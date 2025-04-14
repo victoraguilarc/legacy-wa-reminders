@@ -1,4 +1,3 @@
-import os
 from logging.config import fileConfig
 
 from alembic import context
@@ -19,7 +18,7 @@ fileConfig(config.config_file_name)
 # target_metadata = None
 
 from src.models import SQLModel  # noqa
-from src.core.config import settings # noqa
+from src.common.config import settings # noqa
 
 target_metadata = SQLModel.metadata
 

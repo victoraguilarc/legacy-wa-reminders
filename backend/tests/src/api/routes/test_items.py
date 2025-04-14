@@ -3,7 +3,7 @@ import uuid
 from fastapi.testclient import TestClient
 from sqlmodel import Session
 
-from src.core.config import settings
+from src.common.config import settings
 from tests.src.utils.item import create_random_item
 
 

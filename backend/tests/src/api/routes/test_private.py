@@ -1,7 +1,7 @@
 from fastapi.testclient import TestClient
 from sqlmodel import Session, select
 
-from src.core.config import settings
+from src.common.config import settings
 from src.models import User
 
 

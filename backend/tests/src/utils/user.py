@@ -2,7 +2,7 @@ from fastapi.testclient import TestClient
 from sqlmodel import Session
 
 from src import crud
-from src.core.config import settings
+from src.common.config import settings
 from src.models import User, UserCreate, UserUpdate
 from tests.src.utils.utils import random_email, random_lower_string
 
