@@ -5,7 +5,8 @@ from fastapi import APIRouter, HTTPException
 from sqlmodel import func, select
 
 from src.api.deps import CurrentUser, SessionDep
-from src.models import Item, ItemCreate, ItemPublic, ItemsPublic, ItemUpdate, Message
+from src.common.database.models.item import Item, ItemCreate, ItemPublic, ItemsPublic, ItemUpdate
+from src.common.database.models.message import Message
 
 router = APIRouter(prefix="/items", tags=["items"])
 

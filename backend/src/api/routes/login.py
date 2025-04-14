@@ -10,7 +10,9 @@ from src.api.deps import CurrentUser, SessionDep, get_current_active_superuser
 from src.core import security
 from src.core.config import settings
 from src.core.security import get_password_hash
-from src.models import Message, NewPassword, Token, UserPublic
+from src.common.database.models.message import Message
+from src.common.database.models.auth import NewPassword, Token
+from src.common.database.models.user import UserPublic
 from src.utils import (
     generate_password_reset_token,
     generate_reset_password_email,

@@ -11,7 +11,8 @@ from sqlmodel import Session
 from src.core import security
 from src.core.config import settings
 from src.core.db import engine
-from src.models import TokenPayload, User
+from src.common.database.models.auth import TokenPayload
+from src.common.database.models.user import User
 
 reusable_oauth2 = OAuth2PasswordBearer(
     tokenUrl=f"{settings.API_V1_STR}/login/access-token"

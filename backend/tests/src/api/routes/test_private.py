@@ -2,7 +2,7 @@ from fastapi.testclient import TestClient
 from sqlmodel import Session, select
 
 from src.core.config import settings
-from src.models import User
+from src.common.database.models.user import User
 
 
 def test_create_user(client: TestClient, db: Session) -> None:

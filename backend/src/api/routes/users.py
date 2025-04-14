@@ -12,9 +12,9 @@ from src.api.deps import (
 )
 from src.core.config import settings
 from src.core.security import get_password_hash, verify_password
-from src.models import (
-    Item,
-    Message,
+from src.common.database.models.item import Item
+from src.common.database.models.message import Message
+from src.common.database.models.user import (
     UpdatePassword,
     User,
     UserCreate,

@@ -1,7 +1,7 @@
 from sqlmodel import Session
 
 from src import crud
-from src.models import Item, ItemCreate
+from src.common.database.models.item import Item, ItemCreate
 from tests.src.utils.user import create_random_user
 from tests.src.utils.utils import random_lower_string
 

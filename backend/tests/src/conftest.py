@@ -7,7 +7,8 @@ from sqlmodel import Session, delete
 from src.core.config import settings
 from src.core.db import engine, init_db
 from src.main import app
-from src.models import Item, User
+from src.common.database.models.item import Item
+from src.common.database.models.user import User
 from tests.src.utils.user import authentication_token_from_email
 from tests.src.utils.utils import get_superuser_token_headers
 

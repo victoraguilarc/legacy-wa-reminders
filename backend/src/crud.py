@@ -4,7 +4,8 @@ from typing import Any
 from sqlmodel import Session, select
 
 from src.core.security import get_password_hash, verify_password
-from src.models import Item, ItemCreate, User, UserCreate, UserUpdate
+from src.common.database.models.item import Item, ItemCreate
+from src.common.database.models.user import User, UserCreate, UserUpdate
 
 
 def create_user(*, session: Session, user_create: UserCreate) -> User:

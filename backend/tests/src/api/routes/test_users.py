@@ -7,7 +7,7 @@ from sqlmodel import Session, select
 from src import crud
 from src.core.config import settings
 from src.core.security import verify_password
-from src.models import User, UserCreate
+from src.common.database.models.user import User, UserCreate
 from tests.src.utils.utils import random_email, random_lower_string
 
 

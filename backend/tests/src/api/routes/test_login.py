@@ -6,7 +6,7 @@ from sqlmodel import Session
 from src.core.config import settings
 from src.core.security import verify_password
 from src.crud import create_user
-from src.models import UserCreate
+from src.common.database.models.user import UserCreate
 from tests.src.utils.user import user_authentication_headers
 from tests.src.utils.utils import random_email, random_lower_string
 from src.utils import generate_password_reset_token

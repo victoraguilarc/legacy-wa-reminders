@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends
 from pydantic.networks import EmailStr
 
 from src.api.deps import get_current_active_superuser
-from src.models import Message
+from src.common.database.models.message import Message
 from src.utils import generate_test_email, send_email
 
 router = APIRouter(prefix="/utils", tags=["utils"])
