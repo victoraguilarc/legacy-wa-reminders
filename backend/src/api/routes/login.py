@@ -7,9 +7,9 @@ from fastapi.security import OAuth2PasswordRequestForm
 
 from src import crud
 from src.api.deps import CurrentUser, SessionDep, get_current_active_superuser
-from src.core import security
-from src.core.config import settings
-from src.core.security import get_password_hash
+from src.common import security
+from src.common.config import settings
+from src.common.security import get_password_hash
 from src.models import Message, NewPassword, Token, UserPublic
 from src.utils import (
     generate_password_reset_token,

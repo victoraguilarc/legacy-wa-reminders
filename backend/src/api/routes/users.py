@@ -10,8 +10,8 @@ from src.api.deps import (
     SessionDep,
     get_current_active_superuser,
 )
-from src.core.config import settings
-from src.core.security import get_password_hash, verify_password
+from src.common.config import settings
+from src.common.security import get_password_hash, verify_password
 from src.models import (
     Item,
     Message,

@@ -2,7 +2,7 @@ from fastapi.encoders import jsonable_encoder
 from sqlmodel import Session
 
 from src import crud
-from src.core.security import verify_password
+from src.common.security import verify_password
 from src.models import User, UserCreate, UserUpdate
 from tests.src.utils.utils import random_email, random_lower_string
 

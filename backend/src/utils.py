@@ -9,8 +9,8 @@ import jwt
 from jinja2 import Template
 from jwt.exceptions import InvalidTokenError
 
-from src.core import security
-from src.core.config import settings
+from src.common import security
+from src.common.config import settings
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

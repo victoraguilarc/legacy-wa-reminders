@@ -3,7 +3,7 @@ from typing import Any
 
 from sqlmodel import Session, select
 
-from src.core.security import get_password_hash, verify_password
+from src.common.security import get_password_hash, verify_password
 from src.models import Item, ItemCreate, User, UserCreate, UserUpdate
 
 

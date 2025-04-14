@@ -7,7 +7,7 @@ COMPOSE := @docker compose -f docker-compose.yml
 ARG=
 
 lock:
-	$(COMPOSE) run --rm django poetry lock
+	$(COMPOSE) run --rm backend uv lock
 
 build:
 	$(COMPOSE) build

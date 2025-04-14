@@ -1,7 +1,7 @@
 from sqlmodel import Session, create_engine, select
 
 from src import crud
-from src.core.config import settings
+from src.common.config import settings
 from src.models import User, UserCreate
 
 engine = create_engine(str(settings.SQLALCHEMY_DATABASE_URI))

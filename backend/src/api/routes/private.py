@@ -4,7 +4,7 @@ from fastapi import APIRouter
 from pydantic import BaseModel
 
 from src.api.deps import SessionDep
-from src.core.security import get_password_hash
+from src.common.security import get_password_hash
 from src.models import (
     User,
     UserPublic,
