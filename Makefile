@@ -82,7 +82,7 @@ test_single:
 
 bash:
 	@echo "Opening a shell session"
-	$(COMPOSE) run --rm django bash
+	$(COMPOSE) run --rm backend bash
 
 lint:
 	@echo "Linting..."

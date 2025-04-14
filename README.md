@@ -2,7 +2,7 @@
 
 Project to configure WhatsApp reminders.
 
-Base on the [Official FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template)
+Based on the [FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template)
 
 ## Getting Started
 

@@ -4,14 +4,86 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86dcf582-a994-4729-8596-b292d46c09e4" name="Changes" comment="" />
+    <list default="true" id="86dcf582-a994-4729-8596-b292d46c09e4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/GitLink.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/tests/src/api/routes/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/tests/src/crud/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/tests/src/scripts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/tests/src/utils/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.dockerignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/backend/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/alembic.ini" beforeDir="false" afterPath="$PROJECT_DIR$/backend/alembic.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/README" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/README" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/env.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/env.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/script.py.mako" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/script.py.mako" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/versions/.keep" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/.keep" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/versions/1a31ce608336_add_cascade_delete_relationships.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/1a31ce608336_add_cascade_delete_relationships.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/versions/9c0a54914c78_add_max_length_for_string_varchar_.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/9c0a54914c78_add_max_length_for_string_varchar_.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/versions/d98dd8ec85a3_edit_replace_id_integers_in_all_models_.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/d98dd8ec85a3_edit_replace_id_integers_in_all_models_.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/alembic/versions/e2412789c190_initialize_models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/e2412789c190_initialize_models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/deps.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/deps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/items.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/items.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/login.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/private.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/private.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/users.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/users.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/api/routes/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/backend_pre_start.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend_pre_start.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/core/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/alembic/versions/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/core/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/core/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/core/db.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/core/db.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/core/security.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/core/security.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/crud.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/crud.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/build/new_account.html" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/build/new_account.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/build/reset_password.html" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/build/reset_password.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/build/test_email.html" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/build/test_email.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/src/new_account.mjml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/src/new_account.mjml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/src/reset_password.mjml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/src/reset_password.mjml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/email-templates/src/test_email.mjml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/email-templates/src/test_email.mjml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/initial_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/initial_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/api/routes/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/routes/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/core/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/routes/test_items.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/api/routes/test_items.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/routes/test_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/api/routes/test_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/routes/test_private.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/api/routes/test_private.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/api/routes/test_users.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/api/routes/test_users.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/crud/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/crud/test_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/crud/test_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/scripts/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/scripts/test_backend_pre_start.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/scripts/test_backend_pre_start.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/scripts/test_test_pre_start.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/scripts/test_test_pre_start.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/utils/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/api/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/utils/item.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/utils/item.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/utils/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/utils/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests/utils/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/tests/src/utils/utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/tests_pre_start.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/tests_pre_start.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/app/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/scripts/format.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/scripts/format.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/scripts/lint.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/scripts/lint.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/scripts/prestart.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/scripts/prestart.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/scripts/test.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/scripts/test.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/scripts/tests-start.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/scripts/tests-start.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/uv.lock" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="DarkyenusTimeTracker">
-    <option name="totalTimeSeconds" value="3782" />
+    <option name="totalTimeSeconds" value="8953" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -31,7 +103,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;git@github.com:fastapi/full-stack-fastapi-template.git&quot;,
+    &quot;url&quot;: &quot;git@github.com:victoraguilarc/wa-reminders.git&quot;,
     &quot;accountId&quot;: &quot;37ef3643-8198-4387-909e-27ff5e019663&quot;
   }
 }</component>
@@ -48,22 +120,26 @@
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/vic/Projects/baltra/wa-reminders",
+    "last_opened_file_path": "/Users/vic/Projects/baltra/wa-reminders/backend/src/alembic/versions",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/src/alembic/versions" />
       <recent name="$PROJECT_DIR$" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/tests/src" />
+      <recent name="$PROJECT_DIR$/backend" />
       <recent name="$PROJECT_DIR$/tmp" />
     </key>
   </component>
@@ -84,7 +160,8 @@
       <option name="presentableId" value="Default" />
       <updated>1744602221824</updated>
       <workItem from="1744602223513" duration="4151000" />
-      <workItem from="1744612365280" duration="499000" />
+      <workItem from="1744612365280" duration="2370000" />
+      <workItem from="1744615888873" duration="3883000" />
     </task>
     <servers />
   </component>
